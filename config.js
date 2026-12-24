@@ -3,6 +3,7 @@ window.APP_CONFIG = {
  "id": "orbit",
  "brand": "Orbit",
  "promo": true,
+ "dataBase": "https://raw.githubusercontent.com/easonthian/bullishworld-data/main/orbit/",
  "active": 56,
  "networks": {
   "56": {
